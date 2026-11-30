@@ -6,16 +6,16 @@ a{color:var(--gold)}
 header.top{border-bottom:1px solid var(--line);background:#100e0b}
 header.top .wrap{display:flex;align-items:center;gap:10px;height:56px}
 header.top img{width:32px;height:32px;border-radius:7px}
-header.top b{font-family:"Noto Serif KR",serif;font-size:18px;letter-spacing:1px}
+header.top b{font-family:"Nanum Myeongjo",serif;font-size:18px;letter-spacing:1px}
 header.top nav{margin-left:auto;display:flex;gap:14px;font-size:13px}
 header.top nav a{color:var(--sub);text-decoration:none}
 header.top nav a:hover{color:var(--gold)}
 .hero{position:relative}
 .hero img{display:block;width:100%;max-height:440px;object-fit:cover;filter:brightness(.72)}
 .hero .cap{position:absolute;left:0;right:0;bottom:0;padding:24px 16px;background:linear-gradient(transparent,rgba(16,14,11,.95))}
-.hero h1{margin:0;font-family:"Noto Serif KR",serif;font-size:34px;letter-spacing:2px}
+.hero h1{margin:0;font-family:"Nanum Myeongjo",serif;font-size:34px;letter-spacing:2px}
 .hero p{margin:4px 0 0;color:var(--sub)}
-h2{font-family:"Noto Serif KR",serif;font-size:20px;border-bottom:1px solid var(--line);padding-bottom:6px;margin:32px 0 12px}
+h2{font-family:"Nanum Myeongjo",serif;font-size:20px;border-bottom:1px solid var(--line);padding-bottom:6px;margin:32px 0 12px}
 h3{font-size:16px;margin:20px 0 6px;color:var(--gold)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center}
 .grid img{width:100%;border:1px solid var(--line)}
@@ -37,7 +37,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:18px 0;color:var
 .feat p{margin:4px 0}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0}
 .stats div{background:var(--panel);border:1px solid var(--line);padding:10px;text-align:center}
-.stats b{display:block;font-family:"Noto Serif KR",serif;font-size:22px;color:var(--gold)}
+.stats b{display:block;font-family:"Nanum Myeongjo",serif;font-size:22px;color:var(--gold)}
 .stats span{font-size:12px;color:var(--sub)}
 .links{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
 .links a{display:block;background:var(--panel);border:1px solid var(--line);padding:12px 14px;text-decoration:none;color:var(--text)}
@@ -56,14 +56,14 @@ nav a.on{color:var(--gold)!important}
 .band img{display:block;width:100%;aspect-ratio:16/7;object-fit:cover;filter:brightness(.62);border:1px solid var(--line)}
 .band h2{position:absolute;left:16px;bottom:10px;margin:0;border:0;padding:0;text-shadow:0 2px 6px #000;font-size:22px}
 .band .no{position:absolute;left:16px;top:10px;font:600 12px/1 "Noto Sans KR",sans-serif;letter-spacing:3px;color:var(--gold)}
-.quote{border-left:3px solid var(--gold);padding:4px 0 4px 14px;margin:16px 0;font-family:"Noto Serif KR",serif;font-size:17px;color:#efe4c8}
+.quote{border-left:3px solid var(--gold);padding:4px 0 4px 14px;margin:16px 0;font-family:"Nanum Myeongjo",serif;font-size:17px;color:#efe4c8}
 .timeline{display:flex;gap:0;margin:18px 0 6px;border-top:2px solid var(--line);position:relative}
 .timeline div{flex:1;padding-top:8px;font-size:12px;color:var(--sub);position:relative}
 .timeline div::before{content:"";position:absolute;top:-6px;left:0;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--gold)}
 .timeline b{display:block;color:var(--gold);font-size:13px}
 .nations{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
 .nation{background:var(--panel);border:1px solid var(--line);padding:12px 14px}
-.nation h3{margin:0 0 2px;color:var(--text);font-family:"Noto Serif KR",serif}
+.nation h3{margin:0 0 2px;color:var(--text);font-family:"Nanum Myeongjo",serif}
 .nation .yr{font-size:12px;color:var(--gold);letter-spacing:1px}
 .nation p{margin:6px 0;font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
@@ -71,6 +71,8 @@ nav a.on{color:var(--gold)!important}
 .nation .task{font-size:13px;color:var(--sub);border-top:1px dashed var(--line);padding-top:6px}
 .nation.wide{grid-column:1/-1}
 .ends{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
-.ends div{background:var(--panel);border:1px solid var(--line);padding:12px;text-align:center;font-family:"Noto Serif KR",serif;font-size:14px}
-.closing{text-align:center;font-family:"Noto Serif KR",serif;font-size:24px;color:var(--gold);margin:40px 0 10px;letter-spacing:1px}
+.ends div{background:var(--panel);border:1px solid var(--line);padding:12px;text-align:center;font-family:"Nanum Myeongjo",serif;font-size:14px}
+.closing{text-align:center;font-family:"Nanum Myeongjo",serif;font-size:24px;color:var(--gold);margin:40px 0 10px;letter-spacing:1px}
 @media (max-width:600px){.nations{grid-template-columns:1fr}.ends{grid-template-columns:1fr}.timeline div{font-size:10px}.band img{aspect-ratio:16/9}.closing{font-size:20px}}
+h2,.closing,.hero h1,header.top b,.nation h3,.stats b{font-weight:800}
+.quote,.ends div{font-weight:700}
