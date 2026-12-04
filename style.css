@@ -76,3 +76,5 @@ nav a.on{color:var(--gold)!important}
 @media (max-width:600px){.nations{grid-template-columns:1fr}.ends{grid-template-columns:1fr}.timeline div{font-size:10px}.band img{aspect-ratio:16/9}.closing{font-size:20px}}
 h2,.closing,.hero h1,header.top b,.nation h3,.stats b{font-weight:800}
 .quote,.ends div{font-weight:700}
+
+pre.lic{white-space:pre-wrap;font-size:12px;line-height:1.5;opacity:.85;background:rgba(0,0,0,.15);padding:12px;border-radius:4px;overflow-x:auto}
