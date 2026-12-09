@@ -151,7 +151,11 @@ main.wrap+footer{margin-top:40px}
  th{width:6.5em}
  main.wrap>h2:first-child{font-size:28px}
 }
+footer a{white-space:nowrap}
+.sec-h .no{white-space:nowrap}
 @media (max-width:560px){
+ .sec-h{flex-direction:column;align-items:flex-start;gap:10px}
  table{font-size:13px}
+ th{white-space:normal;width:auto;overflow-wrap:anywhere}
  th,td{padding:8px 5px}
 }
